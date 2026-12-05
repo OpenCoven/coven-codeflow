@@ -1,5 +1,7 @@
 # Coven Code
 
+<img src="https://raw.githubusercontent.com/OpenCoven/.github/93d44fab673718401cf8374d1a579813c163db1b/profile/assets/readme-kit/runtime.svg" width="100%" alt="" />
+
 A small Node CLI for local Coven Code workflows. It runs deterministic local
 command, thread, tool, MCP, skill, plugin, and SDK flows so integration behavior
 can be exercised end-to-end without a hosted service.
